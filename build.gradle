@@ -1,0 +1,33 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev'
+}
+
+group = 'com.makisk.create_redstone_tweaks'
+version = '1.1.1'
+base.archivesName = 'CreateRedstoneTweaks'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = rootProject.neo_version
+    
+    mods {
+        create_redstone_tweaks {
+            sourceSet project.sourceSets.main
+        }
+    }
+}
+
+repositories {
+    maven { url = "https://maven.createmod.net" }
+    maven { url = "https://maven.tterrag.com/" }
+    maven { url = "https://maven.ithundxr.dev/snapshots" }
+}
+
+dependencies {
+    implementation project(':')
+    compileOnly "com.tterrag.registrate:Registrate:${rootProject.registrate_version}"
+    compileOnly "net.createmod.ponder:ponder-neoforge:${rootProject.ponder_version}+mc${rootProject.minecraft_version}"
+    compileOnly "dev.engine-room.flywheel:flywheel-neoforge-api-${rootProject.minecraft_version}:${rootProject.flywheel_version}"
+}

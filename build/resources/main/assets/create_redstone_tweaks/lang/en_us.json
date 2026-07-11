@@ -1,0 +1,13 @@
+{
+  "gui.create_redstone_tweaks.title": "Redstone Mode",
+  "gui.create_redstone_tweaks.action": "Click to Toggle",
+  "gui.create_redstone_tweaks.desc.default": "Ignores Redstone signals. Always accepts/sends packages.",
+  "gui.create_redstone_tweaks.desc.disabled": "Disabled when receiving a Redstone signal.",
+  "gui.create_redstone_tweaks.desc.no_receive": "Cannot receive packages when powered.",
+  "gui.create_redstone_tweaks.desc.no_send": "Cannot send packages when powered.",
+  "gui.create_redstone_tweaks.mode.default": "Ignore",
+  "gui.create_redstone_tweaks.mode.disabled": "Disable on Signal",
+  "gui.create_redstone_tweaks.mode.no_receive": "Do Not Receive on Signal",
+  "gui.create_redstone_tweaks.mode.no_send": "No Send on Signal",
+  "create_redstone_tweaks.display_source.frogport_redstone": "Frogport Redstone Mode"
+}

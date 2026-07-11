@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.makisk.create_redstone_tweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "create_frogport_redstone.refmap.json",
+  "mixins": [
+    "FrogportBlockEntityMixin",
+    "FrogportBlockMixin",
+    "PackagePortBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

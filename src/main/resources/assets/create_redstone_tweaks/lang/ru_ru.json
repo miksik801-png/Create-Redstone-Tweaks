@@ -1,0 +1,13 @@
+{
+  "gui.create_redstone_tweaks.title": "Режим Редстоуна",
+  "gui.create_redstone_tweaks.action": "Нажмите для переключения",
+  "gui.create_redstone_tweaks.desc.default": "Игнорирует сигналы редстоуна. Всегда принимает/отправляет посылки.",
+  "gui.create_redstone_tweaks.desc.disabled": "Отключается при получении сигнала редстоуна.",
+  "gui.create_redstone_tweaks.desc.no_receive": "Не может получать посылки при наличии сигнала.",
+  "gui.create_redstone_tweaks.desc.no_send": "Не может отправлять посылки при наличии сигнала.",
+  "gui.create_redstone_tweaks.mode.default": "Игнорировать",
+  "gui.create_redstone_tweaks.mode.disabled": "Отключать по сигналу",
+  "gui.create_redstone_tweaks.mode.no_receive": "Не принимать по сигналу",
+  "gui.create_redstone_tweaks.mode.no_send": "Не отправлять по сигналу",
+  "create_redstone_tweaks.display_source.frogport_redstone": "Режим Редстоуна Квакпорта"
+}
